@@ -1,1 +1,1 @@
-Welcome to the -ACG- wiki!
+全新地址：[点击进入](https://www.ylyzqq.com/)
