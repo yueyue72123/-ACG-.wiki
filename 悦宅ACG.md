@@ -4,3 +4,4 @@
 # 手机网站打不开用X浏览器:[点击下载](https://www.xbext.com/download/xbrowser-release.apk)
 # 手机网站打不开用Via浏览器:[点击下载](https://res.viayoo.com/v1/via-release-cn.apk)
 # 手机网站打不开用谷歌浏览器:[点击下载](https://count.liqucn.com/d.php?id=6975368722&urlos=android&from_type=wap)
+还进不去请自行修改下WIFI的DNS为8.8.8.8，8.8.4.4
