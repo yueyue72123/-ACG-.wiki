@@ -1,3 +1,4 @@
+# 由于台风影响，目前机房网络设备故障，目前正在处理中....
 # Ctrl+D收藏本页面防止丢失页面网址:https://github.com/yueyue72123/-ACG-/wiki/%E6%82%A6%E5%AE%85ACG
 # 悦宅ACG
 # 最新地址：[点击进入](https://www.ylyzqq.com/)
