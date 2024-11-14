@@ -4,8 +4,8 @@
 # 小站APP：[点击下载](https://www.zpec11tuzcswemyzce.vip/wp-content/uploads/2024/04/erphpdown/2e010c167278cfb15a12611894f83d58.apk)
 
 # 艾莉小屋
-# 最新地址：[点击进入](https://apec7cuzcsdswemyzecwesaewe1.vip/)
-# 小站APP：[点击下载](https://www.apec6cuzcswemyzce.vip/wp-content/uploads/2024/04/20240404193650612-艾莉小屋.rar)
+# 最新地址：[点击进入](https://xyzabc123def456ghi789jkl0.xyz/)
+# 小站APP：[点击下载](https://www.xyzabc123def456ghi789jkl0.xyz/wp-content/uploads/2024/04/20240404193650612-艾莉小屋.rar)
 
 # 手机网站打不开用X浏览器:[点击下载](https://www.xbext.com/download/xbrowser-release.apk)
 # 手机网站打不开用Via浏览器:[点击下载](https://res.viayoo.com/v1/via-release-cn.apk)
